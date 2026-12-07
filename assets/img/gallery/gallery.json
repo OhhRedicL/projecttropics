@@ -1,5 +1,45 @@
 [
   {
+    "src": "assets/img/gallery/civilian/ravetruck.webp",
+    "thumb": "assets/img/gallery/civilian/ravetruck.thumb.webp",
+    "category": "civilian",
+    "title": "Ravetruck",
+    "desc": "",
+    "added": "2026-12-07T19:01:44+00:00",
+    "width": 1919,
+    "height": 1079
+  },
+  {
+    "src": "assets/img/gallery/civilian/mustangltd.webp",
+    "thumb": "assets/img/gallery/civilian/mustangltd.thumb.webp",
+    "category": "civilian",
+    "title": "Mustangltd",
+    "desc": "",
+    "added": "2026-12-07T19:01:44+00:00",
+    "width": 1411,
+    "height": 816
+  },
+  {
+    "src": "assets/img/gallery/civilian/graytruckinsanady.webp",
+    "thumb": "assets/img/gallery/civilian/graytruckinsanady.thumb.webp",
+    "category": "civilian",
+    "title": "Graytruckinsanady",
+    "desc": "",
+    "added": "2026-12-07T19:01:44+00:00",
+    "width": 1362,
+    "height": 598
+  },
+  {
+    "src": "assets/img/gallery/civilian/civtruck.webp",
+    "thumb": "assets/img/gallery/civilian/civtruck.thumb.webp",
+    "category": "civilian",
+    "title": "Civtruck",
+    "desc": "",
+    "added": "2026-12-07T19:01:44+00:00",
+    "width": 1918,
+    "height": 1079
+  },
+  {
     "src": "assets/img/gallery/patrol/ptrp-lspd-bikes.webp",
     "thumb": "assets/img/gallery/patrol/ptrp-lspd-bikes.thumb.webp",
     "category": "patrol",

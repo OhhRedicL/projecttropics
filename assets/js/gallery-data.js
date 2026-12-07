@@ -2,6 +2,42 @@
    To add photos, upload them into assets/img/gallery/<category>/ on GitHub. */
 window.PT_GALLERY = [
  {
+  "src": "assets/img/gallery/civilian/ravetruck.webp",
+  "thumb": "assets/img/gallery/civilian/ravetruck.thumb.webp",
+  "category": "civilian",
+  "title": "Ravetruck",
+  "desc": "",
+  "width": 1919,
+  "height": 1079
+ },
+ {
+  "src": "assets/img/gallery/civilian/mustangltd.webp",
+  "thumb": "assets/img/gallery/civilian/mustangltd.thumb.webp",
+  "category": "civilian",
+  "title": "Mustangltd",
+  "desc": "",
+  "width": 1411,
+  "height": 816
+ },
+ {
+  "src": "assets/img/gallery/civilian/graytruckinsanady.webp",
+  "thumb": "assets/img/gallery/civilian/graytruckinsanady.thumb.webp",
+  "category": "civilian",
+  "title": "Graytruckinsanady",
+  "desc": "",
+  "width": 1362,
+  "height": 598
+ },
+ {
+  "src": "assets/img/gallery/civilian/civtruck.webp",
+  "thumb": "assets/img/gallery/civilian/civtruck.thumb.webp",
+  "category": "civilian",
+  "title": "Civtruck",
+  "desc": "",
+  "width": 1918,
+  "height": 1079
+ },
+ {
   "src": "assets/img/gallery/patrol/ptrp-lspd-bikes.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-lspd-bikes.thumb.webp",
   "category": "patrol",
