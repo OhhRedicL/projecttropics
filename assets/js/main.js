@@ -118,7 +118,7 @@
       '<div class="footer-grid">' +
       '<div><a class="footer-logo" href="index.html" aria-label="Project Tropics Roleplay home"><img src="assets/img/logo-160.png" alt="Project Tropics Roleplay logo" width="140" height="140" loading="lazy"></a>' +
       '<p style="margin-top:18px">A serious, story-driven FiveM roleplay community set in Los Angeles. Built by roleplayers, for roleplayers.</p>' +
-      discordBtn() + "</div>" +
+      "</div>" +
       '<div><h4>Explore</h4><ul>' + NAV.map(function (n) { return '<li><a href="' + n.href + '">' + n.label + "</a></li>"; }).join("") + "</ul></div>" +
       '<div><h4>Departments</h4><ul>' +
       '<li><a href="departments.html#lapd">LAPD</a></li>' +
