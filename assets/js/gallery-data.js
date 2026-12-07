@@ -2,6 +2,33 @@
    To add photos, upload them into assets/img/gallery/<category>/ on GitHub. */
 window.PT_GALLERY = [
  {
+  "src": "assets/img/gallery/patrol/ptrp-lspd-bikes.webp",
+  "thumb": "assets/img/gallery/patrol/ptrp-lspd-bikes.thumb.webp",
+  "category": "patrol",
+  "title": "Ptrp lspd bikes",
+  "desc": "",
+  "width": 1919,
+  "height": 1079
+ },
+ {
+  "src": "assets/img/gallery/patrol/ptrp-chp-park2.webp",
+  "thumb": "assets/img/gallery/patrol/ptrp-chp-park2.thumb.webp",
+  "category": "patrol",
+  "title": "Ptrp chp park2",
+  "desc": "",
+  "width": 1712,
+  "height": 849
+ },
+ {
+  "src": "assets/img/gallery/patrol/ptrp-chp-park1.webp",
+  "thumb": "assets/img/gallery/patrol/ptrp-chp-park1.thumb.webp",
+  "category": "patrol",
+  "title": "Ptrp chp park1",
+  "desc": "",
+  "width": 1715,
+  "height": 855
+ },
+ {
   "src": "assets/img/gallery/patrol/ptrp-palmdale-patrol-meet.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-palmdale-patrol-meet.thumb.webp",
   "category": "patrol",
