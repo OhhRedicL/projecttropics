@@ -2288,3 +2288,35 @@ html.has-promo { --promo-h: 46px; }
   letter-spacing: .04em;
 }
 .soon-tag svg { width: 16px; height: 16px; }
+
+/* Civilian Operations: What We Offer */
+.offer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 6px 0 26px; }
+.offer {
+  padding: 18px 18px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, .03);
+  transition: border-color .25s, box-shadow .25s, transform .25s;
+}
+.offer:hover { transform: translateY(-3px); border-color: var(--pink); box-shadow: 0 0 24px -8px rgba(222, 95, 185, .6); }
+.offer-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.offer-head h3 { margin: 0; font-size: 1.35rem; }
+.offer-icon {
+  flex-shrink: 0;
+  width: 40px; height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(222, 95, 185, .14);
+  border: 1px solid rgba(222, 95, 185, .45);
+  color: var(--pink);
+}
+.offer-icon svg { width: 22px; height: 22px; }
+.offer p { font-size: .95rem; margin-bottom: 10px; }
+.offer p:last-child { margin-bottom: 0; }
+.chips-sm { gap: 6px; margin: 0; }
+.chips-sm .chip { padding: 4px 10px; font-size: .8rem; }
+.check-list-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
+@media (max-width: 640px) {
+  .offer-grid, .check-list-2 { grid-template-columns: 1fr; }
+}

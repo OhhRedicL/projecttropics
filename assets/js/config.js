@@ -30,6 +30,9 @@ window.PT_CONFIG = {
   // CAD (Open CAD button on the Resources page)
   cad: "https://cad.projecttropicsrp.com",
 
+  // Player-operated business list (View Businesses button, Civilian Operations)
+  businesses: "https://cad.projecttropicsrp.com/ptrp/businesses",
+
   // Application form links (Google Forms, Discord threads, etc.)
   applications: {
     lapd: "https://guildbase.gg/apply/project-tropics-roleplay/los-santos-police-department",

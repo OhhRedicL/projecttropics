@@ -48,7 +48,11 @@
     globe: s('<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.5 2.6 3.8 5.8 3.8 9.5S14.5 18.9 12 21.5c-2.5-2.6-3.8-5.8-3.8-9.5S9.5 5.1 12 2.5z"/>'),
     play: s('<circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4z"/>'),
     lock: s('<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>'),
-    check: s('<path d="M20 6 9 17l-5-5"/>')
+    check: s('<path d="M20 6 9 17l-5-5"/>'),
+    card: s('<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/>'),
+    wrench: s('<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>'),
+    smile: s('<circle cx="12" cy="12" r="9.5"/><path d="M8 14.5s1.5 2 4 2 4-2 4-2M9 9.5h.01M15 9.5h.01"/>'),
+    store: s('<path d="M3 9 4.5 4h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/>')
   };
   window.PT_ICONS = ICONS;
 
@@ -152,6 +156,9 @@
       var url = CFG.rosters && CFG.rosters[a.getAttribute("data-roster")];
       if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
       else { a.setAttribute("aria-disabled", "true"); }
+    });
+    root.querySelectorAll('[data-link="businesses"]').forEach(function (a) {
+      a.href = CFG.businesses || "#";
     });
     root.querySelectorAll('[data-link="cad"]').forEach(function (a) {
       a.href = CFG.cad || "#";
