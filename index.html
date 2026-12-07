@@ -24,19 +24,34 @@
     <!-- ================= HERO ================= -->
     <section class="hero">
       <div class="hero-bg" aria-hidden="true">
-        <div class="hero-orb o1"></div>
-        <div class="hero-orb o2"></div>
+        <div class="hero-sky"></div>
+        <div class="hero-horizon"></div>
         <svg class="hero-skyline" viewBox="0 0 1440 220" preserveAspectRatio="none">
-          <path fill="#050208" d="M0 220 V120 H36 V155 H66 V177 H126 V128 H150 V174 H202 V143 H238 V122 H262 V127 H314 V135 H338 V114 H382 V125 H406 V105 H430 V137 H474 V133 H526 V20 H556 V26 H616 V27 H640 V50 H692 V72 H716 V20 L736 0 L756 20 H796 V82 H840 V85 H892 V61 H944 V13 H996 V87 H1026 V104 H1078 V128 H1138 V134 H1174 V95 H1226 V104 H1250 V101 H1274 V149 H1304 V146 H1364 V131 H1408 V151 H1444 V220 Z"/>
-          <g fill="none" stroke="currentColor" stroke-linecap="round">
-            <path d="M92 220 C96 160 100 110 88 60" stroke-width="7"/>
-            <path d="M88 60 C70 50 50 55 34 72 M88 60 C104 46 128 48 144 66 M88 60 C80 40 62 32 44 36 M88 60 C98 40 118 34 136 40 M88 60 C90 44 86 30 78 22" stroke-width="6"/>
-            <path d="M1352 220 C1348 170 1350 120 1362 76" stroke-width="7"/>
-            <path d="M1362 76 C1344 66 1322 70 1306 86 M1362 76 C1378 62 1402 64 1418 82 M1362 76 C1352 56 1334 48 1316 52 M1362 76 C1372 56 1392 50 1410 56 M1362 76 C1364 60 1360 46 1352 38" stroke-width="6"/>
+          <defs>
+            <pattern id="ptWindows" width="46" height="30" patternUnits="userSpaceOnUse">
+              <rect x="6" y="8" width="4" height="5" fill="#FCBD3D" opacity=".6"/>
+              <rect x="27" y="8" width="4" height="5" fill="#FCBD3D" opacity=".18"/>
+              <rect x="17" y="21" width="4" height="5" fill="#F6B057" opacity=".4"/>
+              <rect x="37" y="21" width="4" height="5" fill="#DE5FB9" opacity=".35"/>
+            </pattern>
+          </defs>
+          <path fill="#07030b" d="M0 220 V120 H36 V155 H66 V177 H126 V128 H150 V174 H202 V143 H238 V122 H262 V127 H314 V135 H338 V114 H382 V125 H406 V105 H430 V137 H474 V133 H526 V20 H556 V26 H616 V27 H640 V50 H692 V72 H716 V20 L736 0 L756 20 H796 V82 H840 V85 H892 V61 H944 V13 H996 V87 H1026 V104 H1078 V128 H1138 V134 H1174 V95 H1226 V104 H1250 V101 H1274 V149 H1304 V146 H1364 V131 H1408 V151 H1444 V220 Z"/>
+          <path fill="url(#ptWindows)" d="M0 220 V120 H36 V155 H66 V177 H126 V128 H150 V174 H202 V143 H238 V122 H262 V127 H314 V135 H338 V114 H382 V125 H406 V105 H430 V137 H474 V133 H526 V20 H556 V26 H616 V27 H640 V50 H692 V72 H716 V20 L736 0 L756 20 H796 V82 H840 V85 H892 V61 H944 V13 H996 V87 H1026 V104 H1078 V128 H1138 V134 H1174 V95 H1226 V104 H1250 V101 H1274 V149 H1304 V146 H1364 V131 H1408 V151 H1444 V220 Z"/>
+          <path fill="none" stroke="#DE5FB9" stroke-opacity=".55" stroke-width="1.5" vector-effect="non-scaling-stroke" d="M0 120 V120 H36 V155 H66 V177 H126 V128 H150 V174 H202 V143 H238 V122 H262 V127 H314 V135 H338 V114 H382 V125 H406 V105 H430 V137 H474 V133 H526 V20 H556 V26 H616 V27 H640 V50 H692 V72 H716 V20 L736 0 L756 20 H796 V82 H840 V85 H892 V61 H944 V13 H996 V87 H1026 V104 H1078 V128 H1138 V134 H1174 V95 H1226 V104 H1250 V101 H1274 V149 H1304 V146 H1364 V131 H1408 V151 H1444"/>
+        </svg>
+        <svg class="hero-palm hero-palm-l" viewBox="0 0 200 300">
+          <g fill="none" stroke="#000" stroke-linecap="round">
+            <path d="M92 300 C98 220 104 150 88 80" stroke-width="10"/>
+            <path d="M88 80 C64 66 36 72 14 94 M88 80 C110 60 142 62 164 86 M88 80 C76 54 52 42 26 46 M88 80 C102 54 130 44 154 52 M88 80 C90 58 84 40 72 28" stroke-width="8"/>
           </g>
         </svg>
-        <div class="hero-floor"></div>
-        <div class="hero-scan"></div>
+        <svg class="hero-palm hero-palm-r" viewBox="0 0 200 300">
+          <g fill="none" stroke="#000" stroke-linecap="round">
+            <path d="M108 300 C102 230 104 170 120 116" stroke-width="10"/>
+            <path d="M120 116 C96 102 68 106 46 128 M120 116 C142 96 174 98 194 122 M120 116 C108 90 84 78 58 82 M120 116 C134 90 162 80 186 88 M120 116 C122 94 116 76 104 64" stroke-width="8"/>
+          </g>
+        </svg>
+        <div class="hero-fade"></div>
       </div>
 
       <div class="container hero-content">
@@ -65,14 +80,6 @@
       </div>
       <div class="scroll-cue" aria-hidden="true"></div>
     </section>
-
-    <!-- ================= TICKER ================= -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>LAPD</span><span>LASD</span><span>CHP</span><span>LA Communications</span><span>Civilian Operations</span><span>DOT</span><span>Tropical Explorers welcome</span><span>Los Angeles</span>
-        <span>LAPD</span><span>LASD</span><span>CHP</span><span>LA Communications</span><span>Civilian Operations</span><span>DOT</span><span>Tropical Explorers welcome</span><span>Los Angeles</span>
-      </div>
-    </div>
 
     <!-- ================= IMPORTANT INFO ================= -->
     <section class="section-tight">
