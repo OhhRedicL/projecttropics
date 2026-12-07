@@ -38,10 +38,10 @@ window.PT_CONFIG = {
 
   // Application form links (Google Forms, Discord threads, etc.)
   applications: {
-    lapd: "https://guildbase.gg/apply/project-tropics-roleplay/los-santos-police-department",
-    lasd: "https://guildbase.gg/apply/project-tropics-roleplay/blaine-county-sheriffs-office",
-    chp: "https://guildbase.gg/apply/project-tropics-roleplay/san-andreas-state-troopers",
-    comms: "https://guildbase.gg/apply/project-tropics-roleplay/san-andreas-communications",
+    lapd: "https://guildbase.gg/apply/project-tropics-roleplay/los-angeles-police-department",
+    lasd: "https://guildbase.gg/apply/project-tropics-roleplay/los-angeles-county-sheriffs-office",
+    chp: "https://guildbase.gg/apply/project-tropics-roleplay/california-highway-patrol",
+    comms: "https://guildbase.gg/apply/project-tropics-roleplay/la-communications",
     civ: "https://guildbase.gg/apply/project-tropics-roleplay/civilian-operations",
     dot: "#",
     staff: "#"
