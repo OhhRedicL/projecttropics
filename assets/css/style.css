@@ -2098,3 +2098,172 @@ html.has-promo { --promo-h: 46px; }
   .promo-text strong { font-size: 1.1rem; }
   .promo-link { padding: 4px 10px; font-size: .78rem; }
 }
+
+/* ---------------------------------------------------------
+   PENAL CODE PAGE
+   --------------------------------------------------------- */
+.pc-meta { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px; }
+.pc-meta-item:empty { display: none; }
+.pc-meta-item {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(0, 0, 0, .5);
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: .92rem;
+  color: var(--gold);
+}
+.pc-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 22px; }
+.pc-toolbar .pc-search { flex: 1 1 320px; margin: 0; }
+.pc-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.pc-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, .03);
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: .95rem;
+  cursor: pointer;
+  transition: color .2s, background .2s, border-color .2s, box-shadow .2s;
+}
+.pc-filter:hover { color: var(--text); border-color: var(--gold); }
+.pc-filter[aria-pressed="true"] { color: #000; background: var(--grad); border-color: transparent; box-shadow: var(--glow-gold); }
+.pc-count { font-size: .8rem; padding: 1px 7px; border-radius: 999px; background: rgba(0, 0, 0, .35); }
+.pc-filter[aria-pressed="true"] .pc-count { background: rgba(0, 0, 0, .18); }
+.pc-print { min-height: 44px; }
+.pc-legend { margin-bottom: 34px; }
+.pc-ch-num { font-family: var(--font-display); font-weight: 900; color: var(--orange); margin-right: 2px; }
+.pc-chapter[hidden], #pc-chapters a[hidden], .pc-table tr[hidden] { display: none; }
+.pc-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.pc-table th {
+  padding: 12px 14px;
+  text-align: left;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: .82rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--dim);
+  background: rgba(255, 255, 255, .03);
+  border-bottom: 1px solid var(--line);
+}
+.pc-table td { padding: 11px 14px; border-bottom: 1px solid var(--line); color: var(--muted); vertical-align: middle; }
+.pc-table tbody tr:last-child td { border-bottom: 0; }
+.pc-table tbody tr { transition: background .15s; }
+.pc-table tbody tr:hover { background: rgba(252, 189, 61, .06); }
+.pc-table .r { text-align: right; }
+.pc-code { width: 86px; font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; color: var(--gold); white-space: nowrap; }
+.pc-name { color: var(--text); font-weight: 600; }
+.pc-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sev {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: .8rem;
+  white-space: nowrap;
+  border: 1px solid;
+}
+.sev-felony { color: #ff9fe0; background: rgba(222, 95, 185, .14); border-color: rgba(222, 95, 185, .55); }
+.sev-misdemeanor { color: var(--gold); background: rgba(252, 189, 61, .1); border-color: rgba(252, 189, 61, .5); }
+.sev-infraction { color: #7dffb5; background: rgba(77, 255, 154, .08); border-color: rgba(77, 255, 154, .45); }
+.pc-filter.sev-felony, .pc-filter.sev-misdemeanor, .pc-filter.sev-infraction { background: rgba(255, 255, 255, .03); border-color: var(--line-strong); }
+.pc-filter.sev-felony[aria-pressed="true"], .pc-filter.sev-misdemeanor[aria-pressed="true"], .pc-filter.sev-infraction[aria-pressed="true"] { color: #000; background: var(--grad); border-color: transparent; }
+.pc-disclaimer { margin-top: 30px; font-size: .88rem; color: var(--dim); }
+
+@media (max-width: 640px) {
+  .pc-table, .pc-table tbody, .pc-table tr, .pc-table td { display: block; }
+  .pc-table thead { display: none; }
+  .pc-table { background: transparent; border: 0; border-radius: 0; overflow: visible; }
+  .pc-table tbody tr {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 4px 12px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+  .pc-table tbody tr[hidden] { display: none; }
+  .pc-table td { padding: 0; border: 0; }
+  .pc-code { width: auto; grid-column: 1; }
+  .pc-name { grid-column: 2 / 4; }
+  .pc-table td[data-label="Class"] { grid-column: 1 / 4; }
+  .pc-table td.pc-num { grid-column: auto; text-align: left; font-size: .92rem; }
+  .pc-table td.pc-num::before { content: attr(data-label) " "; color: var(--dim); font-size: .8rem; }
+  .pc-print { width: 100%; justify-content: center; }
+}
+
+/* Clean black-on-white print / PDF of the penal code */
+@media print {
+  body.pc-page { background: #fff !important; color: #000; }
+  body.pc-page::before, body.pc-page::after,
+  .pc-page .site-header, .pc-page .site-footer, .pc-page .to-top, .pc-page .toast,
+  .pc-page .pc-toolbar, .pc-page .rules-aside, .pc-page .breadcrumb, .pc-page .skip-link { display: none !important; }
+  .pc-page .page-hero { padding: 0 0 14px; border: 0; text-align: left; }
+  .pc-page .page-hero::before { display: none; }
+  .pc-page .page-hero h1 { transform: none; filter: none; background: none; color: #000; -webkit-text-fill-color: #000; font-size: 28pt; padding: 0; }
+  .pc-page .page-hero p, .pc-page .pc-meta-item { color: #333; }
+  .pc-page .pc-meta { justify-content: flex-start; }
+  .pc-page .pc-meta-item { border-color: #999; background: none; }
+  .pc-page .section { padding: 0 !important; }
+  .pc-page .rules-layout { display: block; }
+  .pc-page .highlight { background: none; border: 1px solid #999; }
+  .pc-page .highlight::before, .pc-page .highlight-icon { display: none; }
+  .pc-page .highlight h4, .pc-page .highlight p, .pc-page .highlight strong { color: #000; }
+  .pc-page .reveal { opacity: 1 !important; transform: none !important; }
+  .pc-page .rule-group > h2 { color: #000; font-size: 15pt; break-after: avoid; }
+  .pc-page .rule-group > h2 .num { background: #000; color: #fff; }
+  .pc-page .pc-table { background: none; border: 1px solid #999; }
+  .pc-page .pc-table th { color: #000; background: #eee; }
+  .pc-page .pc-table td { color: #000; border-color: #ccc; }
+  .pc-page .pc-table tr { break-inside: avoid; }
+  .pc-page .pc-code, .pc-page .pc-name { color: #000; }
+  .pc-page .sev { color: #000 !important; background: none !important; border-color: #666 !important; }
+  .pc-page .pc-disclaimer { color: #333; }
+}
+.pc-ch-num { white-space: nowrap; flex-shrink: 0; }
+@media (max-width: 900px) {
+  .pc-page #pc-chapters {
+    position: static;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 18px;
+    scrollbar-width: none;
+  }
+  .pc-page #pc-chapters::-webkit-scrollbar { display: none; }
+  .pc-page #pc-chapters a {
+    flex-shrink: 0;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: .88rem;
+  }
+}
+.pc-print-brand { display: none; }
+@media print {
+  .pc-page .pc-print-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; font-family: var(--font-display); font-weight: 900; font-size: 16pt; text-transform: uppercase; color: #000; }
+  .pc-page .pc-print-brand img { width: 48px; height: 48px; }
+  .pc-page .page-hero p { margin: 0; max-width: none; }
+}

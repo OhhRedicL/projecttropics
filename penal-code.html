@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penal Code | Project Tropics Roleplay</title>
+  <meta name="description" content="The Project Tropics Roleplay penal code: every charge with its class, fine, jail time and license points.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,800&family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="resources" class="pc-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <a href="resources.html">Resources</a> / Penal Code</div>
+        <div class="pc-print-brand"><img src="assets/img/logo-160.png" alt="" width="64" height="64"><span>Project Tropics Roleplay</span></div>
+        <h1>Penal Code</h1>
+        <p>The official PTRP penal code used by law enforcement, dispatch and the courts. Search by charge name or code, or filter by class.</p>
+        <div class="pc-meta"><span class="pc-meta-item" id="pc-updated"></span><span class="pc-meta-item" id="pc-total"></span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:50px">
+      <div class="container">
+        <div class="pc-toolbar">
+          <div class="search-box pc-search">
+            <i data-icon="search"></i>
+            <input id="pc-search" type="search" placeholder="Search charges (e.g. 8.19, speeding, robbery)" aria-label="Search charges">
+          </div>
+          <div class="pc-filters" role="group" aria-label="Filter by class">
+            <button class="pc-filter" type="button" data-sev="all" aria-pressed="true">All</button>
+            <button class="pc-filter sev-felony" type="button" data-sev="Felony" aria-pressed="false">Felony <span class="pc-count"></span></button>
+            <button class="pc-filter sev-misdemeanor" type="button" data-sev="Misdemeanor" aria-pressed="false">Misdemeanor <span class="pc-count"></span></button>
+            <button class="pc-filter sev-infraction" type="button" data-sev="Infraction" aria-pressed="false">Infraction <span class="pc-count"></span></button>
+          </div>
+          <button class="btn btn-ghost btn-sm pc-print" type="button"><i data-icon="file"></i><span>Print / Save as PDF</span></button>
+        </div>
+
+        <div class="highlight pc-legend">
+          <div class="highlight-icon"><i data-icon="info"></i></div>
+          <div>
+            <h4>How to Read the Penal Code</h4>
+            <p><strong>Fine</strong> is in in-game dollars. <strong>Jail</strong> is in minutes. <strong>Points</strong> are license points added to the driver's record. A dash means none.</p>
+          </div>
+        </div>
+
+        <div class="rules-layout">
+          <aside class="rules-aside" id="pc-chapters" aria-label="Penal code chapters"></aside>
+          <div>
+            <div id="pc-content"></div>
+            <p class="no-results" id="pc-empty">No charges match your search.</p>
+            <p class="pc-disclaimer">PTRP is a fictional roleplay community. This penal code is for in-game use only and is not real-world legal guidance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/penal-code-data.js"></script>
+  <script src="assets/js/penal-code.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
