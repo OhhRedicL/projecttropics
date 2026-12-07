@@ -2320,3 +2320,6 @@ html.has-promo { --promo-h: 46px; }
 @media (max-width: 640px) {
   .offer-grid, .check-list-2 { grid-template-columns: 1fr; }
 }
+
+/* A resource card that spans the full row */
+.resource-wide { grid-column: 1 / -1; }

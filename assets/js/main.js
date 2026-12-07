@@ -160,6 +160,9 @@
     root.querySelectorAll('[data-link="businesses"]').forEach(function (a) {
       a.href = CFG.businesses || "#";
     });
+    root.querySelectorAll('[data-link="cadCommunity"]').forEach(function (a) {
+      a.href = CFG.cadCommunity || "#";
+    });
     root.querySelectorAll('[data-link="cad"]').forEach(function (a) {
       a.href = CFG.cad || "#";
     });

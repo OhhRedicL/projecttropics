@@ -30,6 +30,9 @@ window.PT_CONFIG = {
   // CAD (Open CAD button on the Resources page)
   cad: "https://cad.projecttropicsrp.com",
 
+  // PTRP community page in the CAD (Resources page card)
+  cadCommunity: "https://cad.projecttropicsrp.com/ptrp",
+
   // Player-operated business list (View Businesses button, Civilian Operations)
   businesses: "https://cad.projecttropicsrp.com/ptrp/businesses",
 
