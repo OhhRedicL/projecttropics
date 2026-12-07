@@ -437,19 +437,34 @@
 
   /* ---------------- Gallery ---------------- */
   var grid = document.getElementById("gallery-grid");
-  if (grid && window.PT_GALLERY) {
+  if (grid && !window.PT_GALLERY) grid = null;
+  if (grid) {
     var limit = parseInt(grid.getAttribute("data-limit"), 10);
-    var items = limit ? window.PT_GALLERY.slice(0, limit) : window.PT_GALLERY;
-    var sceneClasses = ["s1", "s2", "s3", "s4"];
-    var catIcon = { patrol: "shield", pursuits: "car", civilian: "users", events: "star", scenery: "camera" };
-    function media(it, i) {
-      if (it.src) return '<img src="' + it.src + '" alt="' + it.title + '" loading="lazy">';
-      return '<span class="scene ' + sceneClasses[i % 4] + '"><span class="scene-icon">' + (ICONS[catIcon[it.category]] || ICONS.camera) + "</span></span>";
+    var all = window.PT_GALLERY.filter(function (it) { return it.src; });
+    var items = limit ? all.slice(0, limit) : all;
+    var esc = function (t) { return String(t || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+    var catLabel = function (c) { return c ? c.charAt(0).toUpperCase() + c.slice(1) : ""; };
+    var label = function (it) { return it.title || catLabel(it.category) + " photo"; };
+    var media = function (it, full) {
+      var src = full ? it.src : (it.thumb || it.src);
+      var size = it.width && it.height ? ' width="' + it.width + '" height="' + it.height + '"' : "";
+      return '<img src="' + esc(src) + '"' + size + ' alt="' + esc(label(it)) + '"' + (full ? "" : ' loading="lazy"') + ' decoding="async">';
+    };
+    var emptyMsg = '<p class="gallery-empty">Photos coming soon. Share your best shots in our <a href="#" data-link="discord" target="_blank" rel="noopener">Discord</a>.</p>';
+    if (!items.length) {
+      var section = grid.closest("section");
+      if (limit && section) section.hidden = true;
+      else { var holder = grid.parentNode; grid.outerHTML = emptyMsg; hydrate(holder); }
+      grid = null;
     }
+  }
+  if (grid) {
+    grid.insertAdjacentHTML("afterend", '<p class="gallery-empty" hidden>No photos in this category yet. Share your best shots in our <a href="#" data-link="discord" target="_blank" rel="noopener">Discord</a>.</p>');
+    hydrate(grid.parentNode);
     grid.innerHTML = items.map(function (it, i) {
-      return '<button type="button" class="gallery-item reveal ' + (limit ? "" : it.size || "") + '" data-cat="' + it.category + '" data-i="' + i + '" aria-label="Open ' + it.title + '">' +
-        media(it, i) +
-        '<span class="gallery-caption"><span>' + it.category + "</span><strong>" + it.title + "</strong></span></button>";
+      return '<button type="button" class="gallery-item reveal" data-cat="' + esc(it.category) + '" data-i="' + i + '" aria-label="Open ' + esc(label(it)) + '">' +
+        media(it, false) +
+        '<span class="gallery-caption"><span>' + esc(catLabel(it.category)) + "</span><strong>" + esc(it.title) + "</strong></span></button>";
     }).join("");
     grid.querySelectorAll(".reveal").forEach(function (el) {
       if (typeof io !== "undefined") io.observe(el); else el.classList.add("in");
@@ -459,9 +474,14 @@
       b.addEventListener("click", function () {
         var f = b.getAttribute("data-filter");
         document.querySelectorAll("[data-filter]").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+        var shown = 0;
         grid.querySelectorAll(".gallery-item").forEach(function (g) {
-          g.classList.toggle("hide", f !== "all" && g.getAttribute("data-cat") !== f);
+          var hide = f !== "all" && g.getAttribute("data-cat") !== f;
+          g.classList.toggle("hide", hide);
+          if (!hide) shown++;
         });
+        var none = grid.nextElementSibling;
+        if (none && none.classList.contains("gallery-empty")) none.hidden = shown > 0;
       });
     });
 
@@ -476,8 +496,8 @@
     function show(i) {
       current = i;
       var it = items[i];
-      lbMedia.innerHTML = media(it, i);
-      lbCap.textContent = it.title + (it.desc ? " — " + it.desc : "");
+      lbMedia.innerHTML = media(it, true);
+      lbCap.textContent = label(it) + (it.desc ? " — " + it.desc : "");
     }
     function step(d) {
       var v = visibleIdx();
