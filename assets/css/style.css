@@ -1400,7 +1400,6 @@ strong { color: var(--text); }
   z-index: 1;
   left: 16px; right: 16px; bottom: 14px;
 }
-.gallery-caption strong { display: block; font-family: var(--font-ui); font-size: 1.1rem; letter-spacing: .04em; }
 .gallery-caption span {
   font-family: var(--font-ui);
   font-weight: 700;

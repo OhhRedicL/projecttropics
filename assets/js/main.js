@@ -444,7 +444,8 @@
     var items = limit ? all.slice(0, limit) : all;
     var esc = function (t) { return String(t || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
     var catLabel = function (c) { return c ? c.charAt(0).toUpperCase() + c.slice(1) : ""; };
-    var label = function (it) { return it.title || catLabel(it.category) + " photo"; };
+    // Filenames are free-form, so photo names are not shown; captions use the category (plus an optional description).
+    var label = function (it) { return catLabel(it.category) + " photo" + (it.desc ? ": " + it.desc : ""); };
     var media = function (it, full) {
       var src = full ? it.src : (it.thumb || it.src);
       var size = it.width && it.height ? ' width="' + it.width + '" height="' + it.height + '"' : "";
@@ -464,7 +465,7 @@
     grid.innerHTML = items.map(function (it, i) {
       return '<button type="button" class="gallery-item reveal" data-cat="' + esc(it.category) + '" data-i="' + i + '" aria-label="Open ' + esc(label(it)) + '">' +
         media(it, false) +
-        '<span class="gallery-caption"><span>' + esc(catLabel(it.category)) + "</span><strong>" + esc(it.title) + "</strong></span></button>";
+        '<span class="gallery-caption"><span>' + esc(catLabel(it.category)) + "</span></span></button>";
     }).join("");
     grid.querySelectorAll(".reveal").forEach(function (el) {
       if (typeof io !== "undefined") io.observe(el); else el.classList.add("in");
@@ -497,7 +498,7 @@
       current = i;
       var it = items[i];
       lbMedia.innerHTML = media(it, true);
-      lbCap.textContent = label(it) + (it.desc ? " — " + it.desc : "");
+      lbCap.textContent = catLabel(it.category) + (it.desc ? " — " + it.desc : "");
     }
     function step(d) {
       var v = visibleIdx();
