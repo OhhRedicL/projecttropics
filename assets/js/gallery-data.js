@@ -2,6 +2,78 @@
    To add photos, upload them into assets/img/gallery/<category>/ on GitHub. */
 window.PT_GALLERY = [
  {
+  "src": "assets/img/gallery/patrol/sstbacoe.webp",
+  "thumb": "assets/img/gallery/patrol/sstbacoe.thumb.webp",
+  "category": "patrol",
+  "title": "Sstbacoe",
+  "desc": "",
+  "width": 1919,
+  "height": 1079
+ },
+ {
+  "src": "assets/img/gallery/patrol/lspdcarone.webp",
+  "thumb": "assets/img/gallery/patrol/lspdcarone.thumb.webp",
+  "category": "patrol",
+  "title": "Lspdcarone",
+  "desc": "",
+  "width": 1915,
+  "height": 850
+ },
+ {
+  "src": "assets/img/gallery/patrol/intergationlspd.webp",
+  "thumb": "assets/img/gallery/patrol/intergationlspd.thumb.webp",
+  "category": "patrol",
+  "title": "Intergationlspd",
+  "desc": "",
+  "width": 1919,
+  "height": 1079
+ },
+ {
+  "src": "assets/img/gallery/patrol/gamewarden.webp",
+  "thumb": "assets/img/gallery/patrol/gamewarden.thumb.webp",
+  "category": "patrol",
+  "title": "Gamewarden",
+  "desc": "",
+  "width": 1919,
+  "height": 1078
+ },
+ {
+  "src": "assets/img/gallery/civilian/ravetruck.webp",
+  "thumb": "assets/img/gallery/civilian/ravetruck.thumb.webp",
+  "category": "civilian",
+  "title": "Ravetruck",
+  "desc": "",
+  "width": 1919,
+  "height": 1079
+ },
+ {
+  "src": "assets/img/gallery/civilian/mustangltd.webp",
+  "thumb": "assets/img/gallery/civilian/mustangltd.thumb.webp",
+  "category": "civilian",
+  "title": "Mustangltd",
+  "desc": "",
+  "width": 1411,
+  "height": 816
+ },
+ {
+  "src": "assets/img/gallery/civilian/graytruckinsanady.webp",
+  "thumb": "assets/img/gallery/civilian/graytruckinsanady.thumb.webp",
+  "category": "civilian",
+  "title": "Graytruckinsanady",
+  "desc": "",
+  "width": 1362,
+  "height": 598
+ },
+ {
+  "src": "assets/img/gallery/civilian/civtruck.webp",
+  "thumb": "assets/img/gallery/civilian/civtruck.thumb.webp",
+  "category": "civilian",
+  "title": "Civtruck",
+  "desc": "",
+  "width": 1918,
+  "height": 1079
+ },
+ {
   "src": "assets/img/gallery/patrol/ptrp-lspd-bikes.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-lspd-bikes.thumb.webp",
   "category": "patrol",
