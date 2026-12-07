@@ -85,7 +85,7 @@
     '<div class="promo-inner">' +
     '<span class="promo-flake">' + FLAKE + "</span>" +
     '<p class="promo-text"><strong>Snow is in full effect!</strong> <span class="promo-long">Los Angeles is covered in snow for the holidays. Grab your winter gear and hit the streets.</span><span class="promo-short">LA is covered for the holidays.</span></p>' +
-    '<a class="promo-link" href="resources.html#connect">Connect now</a>' +
+    '<a class="promo-link" href="' + (CFG.fivemJoinUrl || "resources.html#connect") + '" target="_blank" rel="noopener">Connect now</a>' +
     '<span class="promo-flake promo-flake-r">' + FLAKE + "</span>" +
     "</div>" +
     '<button class="promo-close" type="button" aria-label="Close holiday banner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>' +
