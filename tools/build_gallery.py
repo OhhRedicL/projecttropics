@@ -43,11 +43,35 @@ def slugify(text):
     return slug or "photo"
 
 
+ACRONYMS = {"ptrp", "lspd", "lapd", "lasd", "bcso", "chp", "sast", "sac", "dot", "civ", "ems", "safr", "swat", "ert", "k9", "la", "pd", "rp", "suv"}
+SMALL_WORDS = {"a", "an", "and", "at", "by", "for", "in", "of", "on", "or", "the", "to", "with"}
+
+
 def title_from(stem):
-    words = re.sub(r"[_\-]+", " ", stem).strip()
-    if not words or GENERIC.match(stem):
+    """Turn a filename into a caption: 'PTRP_lspd_bikes' -> 'LSPD Bikes', 'chp park2' -> 'CHP Park #2'."""
+    if GENERIC.match(stem):
         return ""
-    return words[:1].upper() + words[1:]
+    words = re.sub(r"[_\-]+", " ", stem).split()
+    if words and words[0].lower() == "ptrp" and len(words) > 1:
+        words = words[1:]
+    if words:
+        m = re.fullmatch(r"([A-Za-z]+?)(\d+)", words[-1])
+        if m and m.group(1).lower() not in ACRONYMS:
+            words[-1:] = [m.group(1), "#" + m.group(2)]
+        elif words[-1].isdigit():
+            words[-1] = "#" + words[-1]
+    out = []
+    for i, w in enumerate(words):
+        lw = w.lower()
+        if lw in ACRONYMS:
+            out.append(w.upper())
+        elif i and lw in SMALL_WORDS:
+            out.append(lw)
+        elif w[:1].islower():
+            out.append(w[:1].upper() + w[1:])
+        else:
+            out.append(w)
+    return " ".join(out)
 
 
 def save_webp(img, path, width, quality):

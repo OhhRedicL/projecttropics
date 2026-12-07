@@ -5,7 +5,7 @@ window.PT_GALLERY = [
   "src": "assets/img/gallery/patrol/ptrp-lspd-bikes.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-lspd-bikes.thumb.webp",
   "category": "patrol",
-  "title": "Ptrp lspd bikes",
+  "title": "LSPD Bikes",
   "desc": "",
   "width": 1919,
   "height": 1079
@@ -14,7 +14,7 @@ window.PT_GALLERY = [
   "src": "assets/img/gallery/patrol/ptrp-chp-park2.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-chp-park2.thumb.webp",
   "category": "patrol",
-  "title": "Ptrp chp park2",
+  "title": "CHP Park #2",
   "desc": "",
   "width": 1712,
   "height": 849
@@ -23,7 +23,7 @@ window.PT_GALLERY = [
   "src": "assets/img/gallery/patrol/ptrp-chp-park1.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-chp-park1.thumb.webp",
   "category": "patrol",
-  "title": "Ptrp chp park1",
+  "title": "CHP Park #1",
   "desc": "",
   "width": 1715,
   "height": 855
@@ -32,7 +32,7 @@ window.PT_GALLERY = [
   "src": "assets/img/gallery/patrol/ptrp-palmdale-patrol-meet.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-palmdale-patrol-meet.thumb.webp",
   "category": "patrol",
-  "title": "Ptrp palmdale patrol meet",
+  "title": "Palmdale Patrol Meet",
   "desc": "",
   "width": 1919,
   "height": 1079
@@ -41,7 +41,7 @@ window.PT_GALLERY = [
   "src": "assets/img/gallery/patrol/ptrp-lasd-tahoe-parked.webp",
   "thumb": "assets/img/gallery/patrol/ptrp-lasd-tahoe-parked.thumb.webp",
   "category": "patrol",
-  "title": "Ptrp lasd tahoe parked",
+  "title": "LASD Tahoe Parked",
   "desc": "",
   "width": 1919,
   "height": 1079
