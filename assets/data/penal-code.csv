@@ -70,7 +70,7 @@ Code,Variant,Description,Severity,Class,Category,Fine,Jail (minutes),Points,Bail
 2.15,,Commercial Bribery,Felony,,General,1000,120,0,,no,
 2.16,,Extortion,Misdemeanor,,General,1000,60,0,,no,
 2.20,,Identity Theft,Felony,,General,1500,120,0,,no,
-20.01,,arson,Felony,,General,0,0,0,,no,
+20.01,,arson,Felony,,General,1000,80,0,,no,
 3.01,,Prostitution,Misdemeanor,,General,780,60,0,,no,
 3.02,,Pandering/Pimping,Felony,,General,850,120,0,,no,
 3.03,,Sexual Battery,Misdemeanor,,General,1100,60,0,,no,
