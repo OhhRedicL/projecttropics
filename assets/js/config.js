@@ -19,6 +19,14 @@ window.PT_CONFIG = {
   // Server status page (Status button in the top menu bar)
   statusPage: "https://projecttropicsrp.fivestatus.com/",
 
+  // Holiday banner across the top of every page.
+  // Set enabled to false to hide it after the season.
+  // Change id for a new announcement so it shows again for people who closed the old one.
+  holidayBanner: {
+    enabled: true,
+    id: "snow-2026"
+  },
+
   // CAD (Open CAD button on the Resources page)
   cad: "https://cad.projecttropicsrp.com",
 
