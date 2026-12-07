@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "src": "assets/img/gallery/patrol/ptrp-palmdale-patrol-meet.webp",
+    "thumb": "assets/img/gallery/patrol/ptrp-palmdale-patrol-meet.thumb.webp",
+    "category": "patrol",
+    "title": "Ptrp palmdale patrol meet",
+    "desc": "",
+    "added": "2026-12-07T18:47:04+00:00",
+    "width": 1919,
+    "height": 1079
+  },
+  {
+    "src": "assets/img/gallery/patrol/ptrp-lasd-tahoe-parked.webp",
+    "thumb": "assets/img/gallery/patrol/ptrp-lasd-tahoe-parked.thumb.webp",
+    "category": "patrol",
+    "title": "Ptrp lasd tahoe parked",
+    "desc": "",
+    "added": "2026-12-07T18:47:04+00:00",
+    "width": 1919,
+    "height": 1079
+  }
+]
