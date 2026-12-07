@@ -1670,8 +1670,8 @@ window.PT_PENAL = {
      "code": "20.01",
      "name": "Arson",
      "severity": "Felony",
-     "fine": 0,
-     "jail": 0,
+     "fine": 1000,
+     "jail": 80,
      "points": 0
     }
    ]
