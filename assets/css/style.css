@@ -287,10 +287,9 @@ strong { color: var(--text); }
   text-transform: uppercase;
   color: #000 !important;
   background: var(--grad);
-  background-size: 200% 200%;
-  animation: discordShift 4s ease infinite, discordPulse 1.6s ease-in-out infinite;
+  box-shadow: 0 0 16px rgba(252, 189, 61, .6), 0 0 34px rgba(222, 95, 185, .45);
   white-space: nowrap;
-  transition: transform .25s;
+  transition: transform .25s, box-shadow .25s;
 }
 .btn-discord svg { width: 22px; height: 22px; flex-shrink: 0; }
 /* Light chasing around the button: a spinning disc of light shows through a thin ring.
@@ -326,17 +325,6 @@ strong { color: var(--text); }
   animation: ringSpin 1.8s linear infinite;
 }
 .btn-discord .ring { filter: drop-shadow(0 0 4px rgba(255, 255, 255, .8)); }
-/* Flashing halo */
-.btn-discord::after {
-  content: "";
-  position: absolute;
-  inset: -6px;
-  border-radius: inherit;
-  border: 2px solid var(--pink);
-  opacity: 0;
-  animation: ringFlash 1.6s ease-out infinite;
-  z-index: -2;
-}
 .btn-discord:hover {
   transform: translateY(-2px) scale(1.05);
   box-shadow: 0 0 22px rgba(252, 189, 61, .8), 0 0 50px rgba(222, 95, 185, .7);
@@ -345,18 +333,6 @@ strong { color: var(--text); }
 .btn-discord.lg svg { width: 26px; height: 26px; }
 
 @keyframes ringSpin { to { transform: translate(-50%, -50%) rotate(360deg); } }
-@keyframes discordShift {
-  0%, 100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-}
-@keyframes discordPulse {
-  0%, 100% { box-shadow: 0 0 12px rgba(252, 189, 61, .55), 0 0 28px rgba(222, 95, 185, .35); }
-  50% { box-shadow: 0 0 22px rgba(252, 189, 61, .9), 0 0 48px rgba(222, 95, 185, .75); }
-}
-@keyframes ringFlash {
-  0% { opacity: .9; transform: scale(1); }
-  100% { opacity: 0; transform: scale(1.25); }
-}
 
 /* ---------------------------------------------------------
    BUTTONS
