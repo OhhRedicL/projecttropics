@@ -64,18 +64,6 @@ body::before {
     radial-gradient(700px 500px at 50% 120%, rgba(252, 189, 61, 0.08), transparent 60%),
     var(--bg);
 }
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(252, 189, 61, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(252, 189, 61, 0.035) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 80%);
-}
 
 img { max-width: 100%; display: block; }
 a { color: var(--gold); text-decoration: none; transition: color .2s; }
@@ -935,16 +923,6 @@ strong { color: var(--text); }
   border-bottom: 1px solid var(--line);
   background: var(--dept-bg, var(--grad));
 }
-.dept-banner::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(0, 0, 0, .25) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 0, 0, .25) 1px, transparent 1px);
-  background-size: 22px 22px;
-  opacity: .6;
-}
 .dept-banner::after {
   content: "";
   position: absolute;
@@ -1624,18 +1602,6 @@ strong { color: var(--text); }
     radial-gradient(600px 300px at 15% 0%, rgba(252, 189, 61, .28), transparent 60%),
     radial-gradient(600px 300px at 85% 100%, rgba(222, 95, 185, .32), transparent 60%),
     #07040a;
-}
-.cta-band::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(rgba(252, 189, 61, .07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(252, 189, 61, .07) 1px, transparent 1px);
-  background-size: 34px 34px;
-  mask-image: radial-gradient(ellipse at center, #000, transparent 75%);
-  -webkit-mask-image: radial-gradient(ellipse at center, #000, transparent 75%);
 }
 .cta-band h2 { font-size: clamp(1.8rem, 4.4vw, 3rem); }
 .cta-band p { max-width: 620px; margin: 0 auto 30px; font-size: 1.1rem; }
