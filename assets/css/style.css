@@ -2231,3 +2231,16 @@ html.has-promo { --promo-h: 46px; }
 
 /* A resource card that spans the full row */
 .resource-wide { grid-column: 1 / -1; }
+
+/* Icons: every <i data-icon> wrapper is a centered box, so the SVG sits on the
+   middle of the row instead of the text baseline. */
+i[data-icon] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 0;
+  vertical-align: middle;
+  font-style: normal;
+}
+i[data-icon] > svg { display: block; }
