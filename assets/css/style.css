@@ -953,7 +953,7 @@ strong { color: var(--text); }
 .dept-card:hover .dept-link svg { transform: translateX(6px); }
 
 .dept-lapd { --dept-bg: linear-gradient(135deg, #1a1306, var(--gold) 140%); }
-.dept-lasd { --dept-bg: linear-gradient(135deg, #1c1007, var(--orange) 140%); }
+.dept-lasd { --dept-bg: linear-gradient(180deg, rgba(29, 17, 38, .1), rgba(29, 17, 38, .3)), url("../img/departments/lasd.webp") center 45% / cover no-repeat; }
 .dept-chp { --dept-bg: linear-gradient(180deg, rgba(29, 17, 38, .1), rgba(29, 17, 38, .3)), url("../img/departments/chp.webp") center 40% / cover no-repeat; }
 .dept-civ { --dept-bg: linear-gradient(135deg, #1a0716, var(--pink) 140%); }
 .dept-dot { --dept-bg: linear-gradient(135deg, #160812, var(--pink) 60%, var(--orange) 140%); }
