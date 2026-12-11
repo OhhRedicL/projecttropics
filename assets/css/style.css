@@ -652,28 +652,6 @@ strong { color: var(--text); }
 }
 .connect-strip code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-.scroll-cue {
-  position: absolute;
-  left: 50%; bottom: 26px;
-  transform: translateX(-50%);
-  width: 26px; height: 42px;
-  border: 2px solid rgba(252, 189, 61, .6);
-  border-radius: 14px;
-}
-.scroll-cue::after {
-  content: "";
-  position: absolute;
-  left: 50%; top: 8px;
-  width: 4px; height: 8px;
-  margin-left: -2px;
-  background: var(--gold);
-  border-radius: 2px;
-  animation: cue 1.6s infinite;
-}
-@keyframes cue {
-  0% { opacity: 1; transform: translateY(0); }
-  100% { opacity: 0; transform: translateY(14px); }
-}
 
 
 /* ---------------------------------------------------------
