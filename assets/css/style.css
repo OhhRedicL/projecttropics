@@ -2248,12 +2248,3 @@ i[data-icon] > svg { display: block; }
 /* Resources: Codes & Controls notes */
 .code-note { margin: 14px 0 0; font-size: .92rem; }
 .code-note a { text-decoration: underline; text-underline-offset: 3px; }
-.code-sub { margin: 22px 0 6px; }
-.code-table td.kb-none {
-  font-family: var(--font-ui);
-  font-weight: 600;
-  font-size: .82rem;
-  font-style: italic;
-  color: var(--dim);
-  white-space: nowrap;
-}
