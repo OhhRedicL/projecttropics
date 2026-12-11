@@ -285,10 +285,10 @@ strong { color: var(--text); }
    Uses a plain transform rotation so it moves in every browser. */
 .btn-discord .ring {
   position: absolute;
-  inset: -5px;
+  inset: -3px;
   z-index: -1;
   border-radius: inherit;
-  padding: 3.5px;
+  padding: 3px;
   overflow: hidden;
   pointer-events: none;
   background: linear-gradient(rgba(252, 189, 61, .3), rgba(222, 95, 185, .3));
