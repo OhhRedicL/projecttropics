@@ -1765,7 +1765,7 @@ strong { color: var(--text); }
 .jumpbar .chip { white-space: nowrap; flex-shrink: 0; }
 
 /* LA Communications department colour */
-.dept-comms { --dept-bg: linear-gradient(135deg, #12081a, var(--pink) 70%, var(--gold) 150%); }
+.dept-comms { --dept-bg: linear-gradient(180deg, rgba(29, 17, 38, 0), rgba(29, 17, 38, .15)), url("../img/departments/comms.webp") center 40% / cover no-repeat; }
 
 /* How you get into a department, shown on each department card */
 .dept-entry {
