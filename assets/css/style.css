@@ -2230,7 +2230,22 @@ html.has-promo { --promo-h: 46px; }
 }
 
 /* A resource card that spans the full row */
-.resource-wide { grid-column: 1 / -1; }
+.resource-wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 26px;
+}
+.resource-wide .icon-box { margin: 0; flex-shrink: 0; }
+.resource-wide-text { flex: 1; min-width: 0; }
+.resource-wide-text h3 { margin: 0 0 4px; }
+.resource-wide-text p { margin: 0; }
+.resource-wide .dept-link { flex-shrink: 0; }
+@media (max-width: 640px) {
+  .resource-wide { flex-wrap: wrap; gap: 14px 16px; padding: 18px 20px; }
+  .resource-wide .dept-link { width: 100%; }
+}
 
 /* Icons: every <i data-icon> wrapper is a centered box, so the SVG sits on the
    middle of the row instead of the text baseline. */
