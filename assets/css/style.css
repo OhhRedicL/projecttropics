@@ -1886,7 +1886,7 @@ html.has-promo { --promo-h: 46px; }
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0 52px 4px;
+  padding: 0 20px 4px;
   overflow: hidden;
   color: #fff;
   background:
@@ -1948,24 +1948,6 @@ html.has-promo { --promo-h: 46px; }
   transition: background .2s, color .2s, box-shadow .2s, transform .2s;
 }
 .promo-link:hover { background: var(--gold); color: #000; box-shadow: 0 0 16px rgba(252, 189, 61, .9); transform: translateY(-1px); }
-.promo-close {
-  position: absolute;
-  z-index: 1;
-  right: 8px;
-  top: calc(50% - 2px);
-  transform: translateY(-50%);
-  width: 34px; height: 34px;
-  display: grid;
-  place-items: center;
-  border: 0;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, .25);
-  color: #fff;
-  cursor: pointer;
-  transition: background .2s;
-}
-.promo-close:hover { background: rgba(0, 0, 0, .5); }
-.promo-close svg { width: 16px; height: 16px; }
 /* Gentle snowfall inside the banner */
 .promo-snow { position: absolute; inset: 0; pointer-events: none; }
 .promo-snow i {
@@ -2001,7 +1983,7 @@ html.has-promo { --promo-h: 46px; }
   .promo-short { display: inline; }
 }
 @media (max-width: 480px) {
-  .promo-bar { padding: 0 44px 4px 10px; }
+  .promo-bar { padding: 0 10px 4px; }
   .promo-short, .promo-flake-r { display: none; }
   .promo-text strong { font-size: 1.1rem; }
   .promo-link { padding: 4px 10px; font-size: .78rem; }

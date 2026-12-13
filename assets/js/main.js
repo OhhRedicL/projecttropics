@@ -78,10 +78,7 @@
   var headerEl = document.getElementById("site-header");
   /* Holiday banner (top of every page) */
   var promo = CFG.holidayBanner;
-  var promoKey = promo && "pt-promo-closed-" + promo.id;
-  var promoClosed = false;
-  try { promoClosed = !!(promoKey && localStorage.getItem(promoKey)); } catch (e) {}
-  var showPromo = !!(promo && promo.enabled && !promoClosed);
+  var showPromo = !!(promo && promo.enabled);
   var FLAKE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5M3 10.3l3.4 1-1 3.4M21 13.7l-3.4-1 1-3.4M3 13.7l3.4-1-1-3.4M21 10.3l-3.4 1 1 3.4"/></svg>';
   var promoHTML = !showPromo ? "" :
     '<div class="promo-bar" role="region" aria-label="Holiday announcement">' +
@@ -92,7 +89,6 @@
     '<a class="promo-link" href="' + (CFG.fivemJoinUrl || "resources.html#connect") + '" target="_blank" rel="noopener">Connect now</a>' +
     '<span class="promo-flake promo-flake-r">' + FLAKE + "</span>" +
     "</div>" +
-    '<button class="promo-close" type="button" aria-label="Close holiday banner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>' +
     "</div>";
   if (showPromo) document.documentElement.classList.add("has-promo");
 
@@ -242,16 +238,6 @@
         // Status could not be read (offline, or the lookup was blocked): show nothing rather than a guess.
         cells.forEach(function (c) { c.hidden = true; });
       });
-  }
-
-  var promoClose = document.querySelector(".promo-close");
-  if (promoClose) {
-    promoClose.addEventListener("click", function () {
-      var bar = document.querySelector(".promo-bar");
-      if (bar) bar.parentNode.removeChild(bar);
-      document.documentElement.classList.remove("has-promo");
-      try { localStorage.setItem(promoKey, "1"); } catch (e) {}
-    });
   }
 
   /* ---------------- Header behaviour ---------------- */
