@@ -899,7 +899,6 @@ strong { color: var(--text); }
   display: grid;
   place-items: center;
   overflow: hidden;
-  border-bottom: 1px solid var(--line);
   background: var(--dept-bg, var(--grad));
 }
 .dept-banner::after {
