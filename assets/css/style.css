@@ -1762,6 +1762,10 @@ strong { color: var(--text); }
 .inline-icon { display: inline-grid; vertical-align: middle; }
 .inline-icon svg { width: 18px; height: 18px; }
 .jumpbar .chip { white-space: nowrap; flex-shrink: 0; }
+/* Center the department links; auto margins (not justify-content: center) so the
+   first links stay reachable when the bar scrolls sideways on phones. */
+.jumpbar .chip:first-child { margin-left: auto; }
+.jumpbar .chip:last-child { margin-right: auto; }
 
 /* LA Communications department colour */
 .dept-comms { --dept-bg: linear-gradient(180deg, rgba(29, 17, 38, 0), rgba(29, 17, 38, .15)), url("../img/departments/comms.webp") center 40% / cover no-repeat; }
