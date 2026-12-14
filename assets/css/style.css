@@ -1457,7 +1457,15 @@ strong { color: var(--text); }
 }
 .search-box input::placeholder { color: var(--dim); }
 .search-box input:focus { outline: none; border-color: var(--gold); box-shadow: var(--glow-gold); }
-.search-box svg { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; color: var(--gold); }
+.search-box > i[data-icon] {
+  position: absolute;
+  top: 0; bottom: 0; left: 18px;
+  display: flex;
+  align-items: center;
+  color: var(--gold);
+  pointer-events: none;
+}
+.search-box > i[data-icon] > svg { width: 20px; height: 20px; }
 .rule-group { margin-bottom: 44px; }
 .rule-group > h2 { display: flex; align-items: center; gap: 14px; font-size: 2rem; }
 .rule-group > h2 .num {
