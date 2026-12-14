@@ -2237,6 +2237,8 @@ i[data-icon] > svg { display: block; }
 .code-note { margin: 14px 0 0; font-size: .92rem; }
 .code-note a { text-decoration: underline; text-underline-offset: 3px; }
 
-/* Gradient buttons with a transparent border: start the gradient at the border edge.
-   Otherwise the gradient repeats under the 1px border and shows a gold sliver on the right. */
-.btn, .tab-btn, .chip, .pc-filter { background-origin: border-box; }
+/* Gradients start at the border edge so they never repeat under a border
+   (that repeat showed as a gold line on the right of gradient buttons and tabs).
+   !important because many rules set gradients with the background shorthand,
+   which would otherwise reset this. */
+*, *::before, *::after { background-origin: border-box !important; }
